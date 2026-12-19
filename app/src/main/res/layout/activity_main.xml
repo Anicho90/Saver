@@ -21,7 +21,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="인스타그램 릴스 · 유튜브 쇼츠 링크를 붙여넣거나, 해당 앱에서 '공유 → 클립세이버'를 누르세요. 여러 개는 줄바꿈으로 구분합니다."
+            android:text="인스타그램 릴스·사진 게시물, 유튜브 쇼츠·커뮤니티 이미지 링크를 붙여넣거나, 해당 앱에서 '공유 → 클립세이버'를 누르세요. 여러 개는 줄바꿈으로 구분합니다."
             android:textSize="14sp" />
 
         <EditText
